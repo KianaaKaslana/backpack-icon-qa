@@ -1,0 +1,31 @@
+﻿id,image,gold_label,source,annotation_method,notes
+sword_ok_01,images/sword_ok_01.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+sword_ok_02,images/sword_ok_02.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+sword_ok_03,images/sword_ok_03.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+sword_ok_04,images/sword_ok_04.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+sword_ok_05,images/sword_ok_05.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+sword_ok_06,images/sword_ok_06.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+sword_ok_07,images/sword_ok_07.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+sword_ok_08,images/sword_ok_08.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+sword_ok_09,images/sword_ok_09.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+sword_ok_10,images/sword_ok_10.png,accept,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 accept：清晰的剑图标，无文字；符合目标内容。
+wrong_axe_01,images/wrong_axe_01.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：图像是斧头，不是要求的剑。
+wrong_axe_02,images/wrong_axe_02.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：图像是斧头，不是要求的剑。
+wrong_axe_03,images/wrong_axe_03.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：图像是斧头，不是要求的剑。
+wrong_axe_04,images/wrong_axe_04.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：图像是斧头，不是要求的剑。
+wrong_axe_05,images/wrong_axe_05.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：图像是斧头，不是要求的剑。
+wrong_axe_06,images/wrong_axe_06.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：图像是斧头，不是要求的剑。
+sword_with_text_01,images/sword_with_text_01.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：是剑，但图中有可读的 SWORD 字样。
+sword_with_text_02,images/sword_with_text_02.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：是剑，但图中有可读的 SWORD 字样。
+sword_with_text_03,images/sword_with_text_03.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：是剑，但图中有可读的 SWORD 字样。
+sword_with_text_04,images/sword_with_text_04.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：是剑，但图中有可读的 SWORD 字样。
+ambiguous_blurred_01,images/ambiguous_blurred_01.png,review,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 review：重度模糊，目标类别证据不足，应交人工判断。
+ambiguous_blurred_02,images/ambiguous_blurred_02.png,review,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 review：重度模糊，目标类别证据不足，应交人工判断。
+ambiguous_blurred_03,images/ambiguous_blurred_03.png,review,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 review：重度模糊，目标类别证据不足，应交人工判断。
+wrong_object_01,images/wrong_object_01.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：图像是盾牌，不是要求的剑。
+wrong_object_02,images/wrong_object_02.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：图像是弓，不是要求的剑。
+wrong_object_03,images/wrong_object_03.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：图像是盾牌，不是要求的剑。
+wrong_size_01,images/wrong_size_01.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：内容是剑，但尺寸为 192×256。
+wrong_size_02,images/wrong_size_02.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：内容是剑，但尺寸为 300×300。
+opaque_background_01,images/opaque_background_01.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：内容是剑，但背景没有透明像素。
+corrupt_01,images/corrupt_01.png,reject,synthetic-local:Pillow primitive drawing; scripts/create_samples.py; dataset v1,author_assigned_from_synthetic_construction,人工标签 reject：文件内容损坏，不能作为有效图标解码。
