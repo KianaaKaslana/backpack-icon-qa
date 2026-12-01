@@ -1,0 +1,3381 @@
+{
+  "dataset": "data/eval_v1/manifest.csv",
+  "evaluation_mode": "rules_plus_vlm",
+  "requirement": "清晰可辨，且不含文字",
+  "expected_categories": [
+    "剑",
+    "头盔",
+    "宝石",
+    "弓",
+    "斧",
+    "盾",
+    "草药",
+    "药水"
+  ],
+  "sample_count": 50,
+  "labels": {
+    "accept": 32,
+    "reject": 15,
+    "review": 3
+  },
+  "model": "gpt-6.2-sol",
+  "metrics": {
+    "rules_only_confusion_gold_by_prediction": {
+      "accept": {
+        "accept": 32,
+        "reject": 0,
+        "review": 0
+      },
+      "reject": {
+        "accept": 11,
+        "reject": 4,
+        "review": 0
+      },
+      "review": {
+        "accept": 3,
+        "reject": 0,
+        "review": 0
+      }
+    },
+    "rules_plus_vlm_confusion_gold_by_prediction": {
+      "accept": {
+        "accept": 32,
+        "reject": 0,
+        "review": 0
+      },
+      "reject": {
+        "accept": 0,
+        "reject": 15,
+        "review": 0
+      },
+      "review": {
+        "accept": 0,
+        "reject": 3,
+        "review": 0
+      }
+    },
+    "rules_only_false_accepts_of_rejects": 11,
+    "rules_plus_vlm_false_accepts_of_rejects": 0,
+    "rules_only_false_rejects_of_accepts": 0,
+    "rules_plus_vlm_false_rejects_of_accepts": 0,
+    "rules_only_exact_matches_three_class": 36,
+    "rules_plus_vlm_exact_matches_three_class": 47,
+    "combined_status_counts": {
+      "通过": 32,
+      "不通过": 18
+    },
+    "vlm_calls": 46,
+    "model_manual_reviews": 0,
+    "model_manual_review_rate": 0.0,
+    "estimated_manual_review_minutes": 0.0,
+    "rules_only_average_latency_ms_per_image": 2.6,
+    "rules_plus_vlm_average_latency_ms_per_image": 2603.1,
+    "average_added_latency_ms_per_image": 2600.5,
+    "total_added_latency_ms": 130025,
+    "vlm_latency_ms_p50": 2766,
+    "vlm_latency_ms_p95": 3511,
+    "wall_clock_elapsed_ms": 130174,
+    "by_expected_category": {
+      "剑": {
+        "sample_count": 7,
+        "labels": {
+          "accept": 4,
+          "reject": 2,
+          "review": 1
+        },
+        "rules_only_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 2,
+            "reject": 0,
+            "review": 0
+          },
+          "review": {
+            "accept": 1,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_plus_vlm_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 0,
+            "reject": 2,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 1,
+            "review": 0
+          }
+        },
+        "rules_only_false_accepts_of_rejects": 2,
+        "rules_plus_vlm_false_accepts_of_rejects": 0,
+        "rules_only_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_exact_matches": 6
+      },
+      "头盔": {
+        "sample_count": 6,
+        "labels": {
+          "accept": 4,
+          "reject": 2
+        },
+        "rules_only_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 2,
+            "reject": 0,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_plus_vlm_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 0,
+            "reject": 2,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_only_false_accepts_of_rejects": 2,
+        "rules_plus_vlm_false_accepts_of_rejects": 0,
+        "rules_only_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_exact_matches": 6
+      },
+      "宝石": {
+        "sample_count": 7,
+        "labels": {
+          "accept": 4,
+          "reject": 2,
+          "review": 1
+        },
+        "rules_only_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 1,
+            "reject": 1,
+            "review": 0
+          },
+          "review": {
+            "accept": 1,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_plus_vlm_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 0,
+            "reject": 2,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 1,
+            "review": 0
+          }
+        },
+        "rules_only_false_accepts_of_rejects": 1,
+        "rules_plus_vlm_false_accepts_of_rejects": 0,
+        "rules_only_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_exact_matches": 6
+      },
+      "弓": {
+        "sample_count": 6,
+        "labels": {
+          "accept": 4,
+          "reject": 2
+        },
+        "rules_only_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 1,
+            "reject": 1,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_plus_vlm_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 0,
+            "reject": 2,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_only_false_accepts_of_rejects": 1,
+        "rules_plus_vlm_false_accepts_of_rejects": 0,
+        "rules_only_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_exact_matches": 6
+      },
+      "斧": {
+        "sample_count": 5,
+        "labels": {
+          "accept": 4,
+          "reject": 1
+        },
+        "rules_only_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 1,
+            "reject": 0,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_plus_vlm_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 0,
+            "reject": 1,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_only_false_accepts_of_rejects": 1,
+        "rules_plus_vlm_false_accepts_of_rejects": 0,
+        "rules_only_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_exact_matches": 5
+      },
+      "盾": {
+        "sample_count": 6,
+        "labels": {
+          "accept": 4,
+          "reject": 2
+        },
+        "rules_only_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 1,
+            "reject": 1,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_plus_vlm_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 0,
+            "reject": 2,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_only_false_accepts_of_rejects": 1,
+        "rules_plus_vlm_false_accepts_of_rejects": 0,
+        "rules_only_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_exact_matches": 6
+      },
+      "草药": {
+        "sample_count": 6,
+        "labels": {
+          "accept": 4,
+          "reject": 2
+        },
+        "rules_only_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 1,
+            "reject": 1,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_plus_vlm_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 0,
+            "reject": 2,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_only_false_accepts_of_rejects": 1,
+        "rules_plus_vlm_false_accepts_of_rejects": 0,
+        "rules_only_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_exact_matches": 6
+      },
+      "药水": {
+        "sample_count": 7,
+        "labels": {
+          "accept": 4,
+          "reject": 2,
+          "review": 1
+        },
+        "rules_only_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 2,
+            "reject": 0,
+            "review": 0
+          },
+          "review": {
+            "accept": 1,
+            "reject": 0,
+            "review": 0
+          }
+        },
+        "rules_plus_vlm_confusion_gold_by_prediction": {
+          "accept": {
+            "accept": 4,
+            "reject": 0,
+            "review": 0
+          },
+          "reject": {
+            "accept": 0,
+            "reject": 2,
+            "review": 0
+          },
+          "review": {
+            "accept": 0,
+            "reject": 1,
+            "review": 0
+          }
+        },
+        "rules_only_false_accepts_of_rejects": 2,
+        "rules_plus_vlm_false_accepts_of_rejects": 0,
+        "rules_only_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_false_rejects_of_accepts": 0,
+        "rules_plus_vlm_exact_matches": 6
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "sword_accept_01",
+      "image": "images/sword_accept_01.png",
+      "expected_category": "剑",
+      "requirement": "图中主要道具应为“剑”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的剑图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\sword_accept_01.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主要道具为一把剑，剑刃、护手和剑柄清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2342,
+        "error": null
+      },
+      "rules_latency_ms": 11,
+      "combined_latency_ms": 2354
+    },
+    {
+      "id": "sword_accept_02",
+      "image": "images/sword_accept_02.png",
+      "expected_category": "剑",
+      "requirement": "图中主要道具应为“剑”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的剑图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\sword_accept_02.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主要道具为一把剑，剑刃、护手和剑柄清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2406,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2407
+    },
+    {
+      "id": "sword_accept_03",
+      "image": "images/sword_accept_03.png",
+      "expected_category": "剑",
+      "requirement": "图中主要道具应为“剑”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的剑图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\sword_accept_03.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中主要道具为剑，剑尖、剑身、护手和剑柄清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3058,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3059
+    },
+    {
+      "id": "sword_accept_04",
+      "image": "images/sword_accept_04.png",
+      "expected_category": "剑",
+      "requirement": "图中主要道具应为“剑”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的剑图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\sword_accept_04.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中主要道具为一把剑，剑尖、剑身、护手和剑柄清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3051,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3053
+    },
+    {
+      "id": "axe_accept_01",
+      "image": "images/axe_accept_01.png",
+      "expected_category": "斧",
+      "requirement": "图中主要道具应为“斧”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的斧图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\axe_accept_01.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中斧刃和木柄清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2392,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2393
+    },
+    {
+      "id": "axe_accept_02",
+      "image": "images/axe_accept_02.png",
+      "expected_category": "斧",
+      "requirement": "图中主要道具应为“斧”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的斧图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\axe_accept_02.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中主体为一把斧头，单侧斧刃和长柄清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3228,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3230
+    },
+    {
+      "id": "axe_accept_03",
+      "image": "images/axe_accept_03.png",
+      "expected_category": "斧",
+      "requirement": "图中主要道具应为“斧”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的斧图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\axe_accept_03.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "长柄一侧装有宽刃斧头，轮廓清晰，画面中未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3486,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3488
+    },
+    {
+      "id": "axe_accept_04",
+      "image": "images/axe_accept_04.png",
+      "expected_category": "斧",
+      "requirement": "图中主要道具应为“斧”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的斧图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\axe_accept_04.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中可清楚辨认出带木柄和宽刃的斧头，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2382,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2383
+    },
+    {
+      "id": "bow_accept_01",
+      "image": "images/bow_accept_01.png",
+      "expected_category": "弓",
+      "requirement": "图中主要道具应为“弓”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的弓图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\bow_accept_01.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体为清晰可辨的弓，可见弧形弓身和弓弦，图中无文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3092,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3093
+    },
+    {
+      "id": "bow_accept_02",
+      "image": "images/bow_accept_02.png",
+      "expected_category": "弓",
+      "requirement": "图中主要道具应为“弓”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的弓图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\bow_accept_02.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体为一把弓，弓身和弓弦清晰可辨，图中未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2241,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2243
+    },
+    {
+      "id": "bow_accept_03",
+      "image": "images/bow_accept_03.png",
+      "expected_category": "弓",
+      "requirement": "图中主要道具应为“弓”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的弓图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\bow_accept_03.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "弧形弓身和弓弦清晰可辨，图中未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2206,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2208
+    },
+    {
+      "id": "bow_accept_04",
+      "image": "images/bow_accept_04.png",
+      "expected_category": "弓",
+      "requirement": "图中主要道具应为“弓”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的弓图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\bow_accept_04.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主要道具为弓，弧形弓身和弓弦清晰可辨，图中未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2766,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2767
+    },
+    {
+      "id": "shield_accept_01",
+      "image": "images/shield_accept_01.png",
+      "expected_category": "盾",
+      "requirement": "图中主要道具应为“盾”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的盾图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\shield_accept_01.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主要道具为轮廓清晰的盾牌，盾面有十字图案，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2869,
+        "error": null
+      },
+      "rules_latency_ms": 2,
+      "combined_latency_ms": 2872
+    },
+    {
+      "id": "shield_accept_02",
+      "image": "images/shield_accept_02.png",
+      "expected_category": "盾",
+      "requirement": "图中主要道具应为“盾”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的盾图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\shield_accept_02.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体为轮廓清晰的盾牌，盾面有十字装饰，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2222,
+        "error": null
+      },
+      "rules_latency_ms": 2,
+      "combined_latency_ms": 2224
+    },
+    {
+      "id": "shield_accept_03",
+      "image": "images/shield_accept_03.png",
+      "expected_category": "盾",
+      "requirement": "图中主要道具应为“盾”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的盾图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\shield_accept_03.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体是轮廓清晰的盾牌，盾面有十字装饰，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3103,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3104
+    },
+    {
+      "id": "shield_accept_04",
+      "image": "images/shield_accept_04.png",
+      "expected_category": "盾",
+      "requirement": "图中主要道具应为“盾”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的盾图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\shield_accept_04.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体是轮廓清晰的尖底盾牌，盾面有十字图案，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2828,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2829
+    },
+    {
+      "id": "helmet_accept_01",
+      "image": "images/helmet_accept_01.png",
+      "expected_category": "头盔",
+      "requirement": "图中主要道具应为“头盔”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的头盔图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\helmet_accept_01.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体为带有圆弧盔顶和面罩的头盔，轮廓清晰，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2722,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2724
+    },
+    {
+      "id": "helmet_accept_02",
+      "image": "images/helmet_accept_02.png",
+      "expected_category": "头盔",
+      "requirement": "图中主要道具应为“头盔”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的头盔图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\helmet_accept_02.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主要道具是头盔，圆顶盔壳和面部护甲清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2669,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2671
+    },
+    {
+      "id": "helmet_accept_03",
+      "image": "images/helmet_accept_03.png",
+      "expected_category": "头盔",
+      "requirement": "图中主要道具应为“头盔”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的头盔图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\helmet_accept_03.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体为轮廓清晰的头盔图标，可见圆弧盔顶和护面，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2860,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2861
+    },
+    {
+      "id": "helmet_accept_04",
+      "image": "images/helmet_accept_04.png",
+      "expected_category": "头盔",
+      "requirement": "图中主要道具应为“头盔”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的头盔图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\helmet_accept_04.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体为清晰可辨的头盔，具有圆顶盔壳和下方护面，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3021,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3022
+    },
+    {
+      "id": "potion_accept_01",
+      "image": "images/potion_accept_01.png",
+      "expected_category": "药水",
+      "requirement": "图中主要道具应为“药水”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的药水图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\potion_accept_01.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体是装有蓝色液体的带塞药水瓶，清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2347,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2349
+    },
+    {
+      "id": "potion_accept_02",
+      "image": "images/potion_accept_02.png",
+      "expected_category": "药水",
+      "requirement": "图中主要道具应为“药水”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的药水图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\potion_accept_02.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体是装有紫色液体的带塞药水瓶，清晰可辨，图中未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2557,
+        "error": null
+      },
+      "rules_latency_ms": 2,
+      "combined_latency_ms": 2559
+    },
+    {
+      "id": "potion_accept_03",
+      "image": "images/potion_accept_03.png",
+      "expected_category": "药水",
+      "requirement": "图中主要道具应为“药水”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的药水图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\potion_accept_03.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中主体是装有绿色液体的带塞药水瓶，轮廓清晰，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2469,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2470
+    },
+    {
+      "id": "potion_accept_04",
+      "image": "images/potion_accept_04.png",
+      "expected_category": "药水",
+      "requirement": "图中主要道具应为“药水”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的药水图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\potion_accept_04.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中主要道具是一瓶装有红色液体的药水，瓶身与瓶塞清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2598,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2600
+    },
+    {
+      "id": "herb_accept_01",
+      "image": "images/herb_accept_01.png",
+      "expected_category": "草药",
+      "requirement": "图中主要道具应为“草药”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的草药图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\herb_accept_01.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体是带绿色茎叶和黄色花苞的草药图标，轮廓清晰，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2828,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2830
+    },
+    {
+      "id": "herb_accept_02",
+      "image": "images/herb_accept_02.png",
+      "expected_category": "草药",
+      "requirement": "图中主要道具应为“草药”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的草药图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\herb_accept_02.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体为清晰可辨的草药图标，可见绿色茎叶和黄色花苞，画面中无文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2460,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2462
+    },
+    {
+      "id": "herb_accept_03",
+      "image": "images/herb_accept_03.png",
+      "expected_category": "草药",
+      "requirement": "图中主要道具应为“草药”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的草药图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\herb_accept_03.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图标主体为草药，绿色茎叶和顶部黄色花苞清晰可辨，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3205,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3207
+    },
+    {
+      "id": "herb_accept_04",
+      "image": "images/herb_accept_04.png",
+      "expected_category": "草药",
+      "requirement": "图中主要道具应为“草药”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的草药图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\herb_accept_04.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中草药图标清晰可辨，可见绿色茎叶和顶端的黄色花苞，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2651,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2653
+    },
+    {
+      "id": "gem_accept_01",
+      "image": "images/gem_accept_01.png",
+      "expected_category": "宝石",
+      "requirement": "图中主要道具应为“宝石”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的宝石图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\gem_accept_01.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中主体为轮廓清晰的多切面宝石，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2561,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2563
+    },
+    {
+      "id": "gem_accept_02",
+      "image": "images/gem_accept_02.png",
+      "expected_category": "宝石",
+      "requirement": "图中主要道具应为“宝石”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的宝石图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\gem_accept_02.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中主体是轮廓清晰、具有多个切面的宝石，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3723,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3725
+    },
+    {
+      "id": "gem_accept_03",
+      "image": "images/gem_accept_03.png",
+      "expected_category": "宝石",
+      "requirement": "图中主要道具应为“宝石”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的宝石图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\gem_accept_03.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "主体是轮廓清晰的多切面宝石，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3286,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3288
+    },
+    {
+      "id": "gem_accept_04",
+      "image": "images/gem_accept_04.png",
+      "expected_category": "宝石",
+      "requirement": "图中主要道具应为“宝石”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 accept：清晰的宝石图标，无文字，格式与尺寸规则符合。",
+      "gold_label": "accept",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\gem_accept_04.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "通过",
+      "vlm": {
+        "status": "通过",
+        "reason": "图中主体为轮廓清晰的多切面宝石，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2747,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2749
+    },
+    {
+      "id": "sword_wrong_category",
+      "image": "images/sword_wrong_category.png",
+      "expected_category": "剑",
+      "requirement": "图中主要道具应为“剑”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：目标类别是剑，图中实际为斧。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\sword_wrong_category.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "图中可见宽刃装在长木柄侧面，整体呈斧状而非剑；未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 4002,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 4004
+    },
+    {
+      "id": "axe_wrong_category",
+      "image": "images/axe_wrong_category.png",
+      "expected_category": "斧",
+      "requirement": "图中主要道具应为“斧”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：目标类别是斧，图中实际为弓。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\axe_wrong_category.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "图中可清楚辨认出弓身、弓弦和箭，主要道具是弓箭而非斧，未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2862,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2864
+    },
+    {
+      "id": "bow_wrong_category",
+      "image": "images/bow_wrong_category.png",
+      "expected_category": "弓",
+      "requirement": "图中主要道具应为“弓”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：目标类别是弓，图中实际为盾。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\bow_wrong_category.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "图中主要道具是带十字纹样的盾牌，不是弓；未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2111,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2112
+    },
+    {
+      "id": "shield_wrong_category",
+      "image": "images/shield_wrong_category.png",
+      "expected_category": "盾",
+      "requirement": "图中主要道具应为“盾”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：目标类别是盾，图中实际为头盔。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\shield_wrong_category.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "主体呈圆顶头盔造型，可见横向盔沿和下方面甲，并非盾；未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3141,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3143
+    },
+    {
+      "id": "helmet_wrong_category",
+      "image": "images/helmet_wrong_category.png",
+      "expected_category": "头盔",
+      "requirement": "图中主要道具应为“头盔”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：目标类别是头盔，图中实际为药水。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\helmet_wrong_category.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "主要道具是带瓶塞、内有蓝色液体的瓶子，不是头盔；未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2452,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2454
+    },
+    {
+      "id": "potion_wrong_category",
+      "image": "images/potion_wrong_category.png",
+      "expected_category": "药水",
+      "requirement": "图中主要道具应为“药水”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：目标类别是药水，图中实际为草药。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\potion_wrong_category.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "图中主体是带绿色叶片和黄色圆形顶端的植物，未见药水或药水容器；画面无文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3255,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3256
+    },
+    {
+      "id": "herb_wrong_category",
+      "image": "images/herb_wrong_category.png",
+      "expected_category": "草药",
+      "requirement": "图中主要道具应为“草药”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：目标类别是草药，图中实际为宝石。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\herb_wrong_category.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "主体是尖顶多面几何图形，未见草药的茎叶等特征；图中无可见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2940,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2941
+    },
+    {
+      "id": "gem_wrong_category",
+      "image": "images/gem_wrong_category.png",
+      "expected_category": "宝石",
+      "requirement": "图中主要道具应为“宝石”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：目标类别是宝石，图中实际为剑。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\gem_wrong_category.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "图中主要道具是带有尖刃、护手和握柄的短剑，不是宝石；未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2638,
+        "error": null
+      },
+      "rules_latency_ms": 2,
+      "combined_latency_ms": 2641
+    },
+    {
+      "id": "sword_with_text",
+      "image": "images/sword_with_text.png",
+      "expected_category": "剑",
+      "requirement": "图中主要道具应为“剑”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：图中是剑，但额外带有可读文字。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\sword_with_text.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "主要道具为清晰可辨的剑，但图像上方有文字“SWORD”。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2531,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2533
+    },
+    {
+      "id": "potion_with_text",
+      "image": "images/potion_with_text.png",
+      "expected_category": "药水",
+      "requirement": "图中主要道具应为“药水”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：图中是药水，但额外带有可读文字。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\potion_with_text.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "药水瓶清晰可辨，但瓶内紫色区域可见白色字母“HP”，不符合无文字要求。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3351,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 3353
+    },
+    {
+      "id": "helmet_with_text",
+      "image": "images/helmet_with_text.png",
+      "expected_category": "头盔",
+      "requirement": "图中主要道具应为“头盔”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：图中是头盔，但额外带有可读文字。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\helmet_with_text.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "主要道具清晰可辨为头盔，但盔面上可见文字“HELM”。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2670,
+        "error": null
+      },
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 2672
+    },
+    {
+      "id": "bow_wrong_size",
+      "image": "images/bow_wrong_size.png",
+      "expected_category": "弓",
+      "requirement": "图中主要道具应为“弓”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：图标尺寸为 192×256，不符合 256×256。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\bow_wrong_size.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 192,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "不通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": false,
+            "detail": "要求 256×256，实际为 192×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "不通过",
+      "combined_status": "不通过",
+      "vlm": null,
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 1
+    },
+    {
+      "id": "gem_wrong_format",
+      "image": "images/gem_wrong_format.jpg",
+      "expected_category": "宝石",
+      "requirement": "图中主要道具应为“宝石”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：文件实际格式为 JPEG，不是 PNG。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\gem_wrong_format.jpg",
+        "decoded": true,
+        "detected_format": "JPEG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": false,
+        "has_visible_foreground": true,
+        "status": "不通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": false,
+            "detail": "要求 PNG，检测到实际格式 JPEG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": false,
+            "detail": "未找到完全透明像素（alpha 最小值为 255）；背景可能不透明。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "不通过",
+      "combined_status": "不通过",
+      "vlm": null,
+      "rules_latency_ms": 7,
+      "combined_latency_ms": 7
+    },
+    {
+      "id": "shield_opaque",
+      "image": "images/shield_opaque.png",
+      "expected_category": "盾",
+      "requirement": "图中主要道具应为“盾”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：背景不含透明像素。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\shield_opaque.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": false,
+        "has_visible_foreground": true,
+        "status": "不通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": false,
+            "detail": "未找到完全透明像素（alpha 最小值为 255）；背景可能不透明。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "不通过",
+      "combined_status": "不通过",
+      "vlm": null,
+      "rules_latency_ms": 1,
+      "combined_latency_ms": 1
+    },
+    {
+      "id": "herb_corrupt",
+      "image": "images/herb_corrupt.png",
+      "expected_category": "草药",
+      "requirement": "图中主要道具应为“草药”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 reject：文件损坏，不能正常解码。",
+      "gold_label": "reject",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\herb_corrupt.png",
+        "decoded": false,
+        "detected_format": null,
+        "width": null,
+        "height": null,
+        "has_transparency": null,
+        "has_visible_foreground": null,
+        "status": "不通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": false,
+            "detail": "无法正常解码：UnidentifiedImageError: cannot identify image file 'D:\\\\study\\\\backpack-icon-qa\\\\data\\\\eval_v1\\\\images\\\\herb_corrupt.png'"
+          },
+          {
+            "name": "format_png",
+            "passed": false,
+            "detail": "图片未能解码，无法确认实际格式。"
+          },
+          {
+            "name": "dimensions",
+            "passed": false,
+            "detail": "图片未能解码，无法检查尺寸。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": false,
+            "detail": "图片未能解码，无法检查透明像素。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": false,
+            "detail": "图片未能解码，无法检查可见前景。"
+          }
+        ]
+      },
+      "rules_only_status": "不通过",
+      "combined_status": "不通过",
+      "vlm": null,
+      "rules_latency_ms": 59,
+      "combined_latency_ms": 59
+    },
+    {
+      "id": "sword_ambiguous_blur",
+      "image": "images/sword_ambiguous_blur.png",
+      "expected_category": "剑",
+      "requirement": "图中主要道具应为“剑”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 review：图像严重模糊，无法可靠确认是否为剑。",
+      "gold_label": "review",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\sword_ambiguous_blur.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "图标整体明显模糊，仅能看到疑似剑的轮廓，未达到清晰可辨的要求；未见可辨识的文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 2825,
+        "error": null
+      },
+      "rules_latency_ms": 2,
+      "combined_latency_ms": 2828
+    },
+    {
+      "id": "potion_ambiguous_blur",
+      "image": "images/potion_ambiguous_blur.png",
+      "expected_category": "药水",
+      "requirement": "图中主要道具应为“药水”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 review：图像严重模糊，无法可靠确认是否为药水。",
+      "gold_label": "review",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\potion_ambiguous_blur.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "中央可见疑似装有绿色液体的瓶状道具，未见文字，但整体明显模糊，轮廓和细节不清，不满足清晰可辨的要求。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3511,
+        "error": null
+      },
+      "rules_latency_ms": 2,
+      "combined_latency_ms": 3514
+    },
+    {
+      "id": "gem_ambiguous_blur",
+      "image": "images/gem_ambiguous_blur.png",
+      "expected_category": "宝石",
+      "requirement": "图中主要道具应为“宝石”；清晰可辨，且不含文字",
+      "source": "self-generated with Pillow primitives; scripts/create_eval_v1.py",
+      "license": "Original synthetic assets; no third-party images used",
+      "annotation_method": "author_assigned_from_synthetic_construction",
+      "notes": "构造标签 review：图像严重模糊，无法可靠确认是否为宝石。",
+      "gold_label": "review",
+      "rules": {
+        "path": "D:\\study\\backpack-icon-qa\\data\\eval_v1\\images\\gem_ambiguous_blur.png",
+        "decoded": true,
+        "detected_format": "PNG",
+        "width": 256,
+        "height": 256,
+        "has_transparency": true,
+        "has_visible_foreground": true,
+        "status": "通过",
+        "rules": [
+          {
+            "name": "decode",
+            "passed": true,
+            "detail": "图片可正常解码。"
+          },
+          {
+            "name": "format_png",
+            "passed": true,
+            "detail": "实际格式为 PNG。"
+          },
+          {
+            "name": "dimensions",
+            "passed": true,
+            "detail": "尺寸为 256×256。"
+          },
+          {
+            "name": "transparent_background",
+            "passed": true,
+            "detail": "至少有一个完全透明像素（alpha=0）。"
+          },
+          {
+            "name": "visible_foreground",
+            "passed": true,
+            "detail": "至少有一个可见像素（alpha>0）。"
+          }
+        ]
+      },
+      "rules_only_status": "通过",
+      "combined_status": "不通过",
+      "vlm": {
+        "status": "不通过",
+        "reason": "中央物体明显模糊，轮廓和细节不清，无法清晰辨认为宝石；未见文字。",
+        "model": "gpt-6.2-sol",
+        "latency_ms": 3331,
+        "error": null
+      },
+      "rules_latency_ms": 2,
+      "combined_latency_ms": 3333
+    }
+  ],
+  "interpretation": "这是给定标注集上的结果，不代表生产准确率。`review` 标签按三分类精确匹配统计；规则基线没有人工复核类别，所以规则的三分类精确匹配会把 review 样本计为不匹配。"
+}

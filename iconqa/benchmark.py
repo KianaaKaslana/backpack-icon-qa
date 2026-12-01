@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from .rules import inspect_image
-from .settings import get_vlm_settings
+from .settings import PROJECT_ROOT, get_vlm_settings
 from .vlm import inspect_with_vlm
 
 
@@ -30,7 +30,7 @@ def _percentile(values: list[int], quantile: float) -> int | None:
 def run_benchmark(
     manifest_path: str | Path,
     *,
-    requirement: str,
+    requirement: str | None = None,
     model: str | None = None,
     base_url: str | None = None,
     review_seconds: float = 45,
@@ -56,6 +56,17 @@ def run_benchmark(
         if label not in GOLD_LABELS:
             raise ValueError(f"manifest 第 {row_number} 行 gold_label 必须是 {sorted(GOLD_LABELS)}")
         image_path = (manifest_path.parent / row["image"]).resolve()
+        expected_category = row.get("expected_category", "").strip()
+        row_requirement = row.get("requirement", "").strip()
+        if not row_requirement and expected_category:
+            common_requirement = requirement or "清晰可辨，且不含文字"
+            row_requirement = f"图中主要道具应为“{expected_category}”；{common_requirement}"
+        elif not row_requirement:
+            row_requirement = requirement or ""
+        if not row_requirement:
+            raise ValueError(
+                f"manifest 第 {row_number} 行缺少 expected_category/requirement，且未提供 --require。"
+            )
         rule_started = time.perf_counter()
         inspection = inspect_image(image_path)
         rule_ms = round((time.perf_counter() - rule_started) * 1000)
@@ -72,7 +83,7 @@ def run_benchmark(
             combined_ms = rule_ms
         else:
             combined_started = time.perf_counter()
-            vlm_result = inspect_with_vlm(image_path, requirement, model=model, base_url=base_url)
+            vlm_result = inspect_with_vlm(image_path, row_requirement, model=model, base_url=base_url)
             combined_ms = round((time.perf_counter() - combined_started) * 1000) + rule_ms
             final_status = vlm_result.status
             vlm_ms_values.append(vlm_result.latency_ms)
@@ -80,7 +91,10 @@ def run_benchmark(
         results.append({
             "id": row.get("id", ""),
             "image": row["image"],
+            "expected_category": expected_category,
+            "requirement": row_requirement,
             "source": row["source"],
+            "license": row.get("license", "unspecified"),
             "annotation_method": row.get("annotation_method", "unspecified"),
             "notes": row["notes"],
             "gold_label": label,
@@ -117,10 +131,60 @@ def run_benchmark(
     combined_false_rejects = (sum(r["gold_label"] == "accept" and r["combined_status"] == "不通过" for r in results)
                               if run_vlm else None)
 
+    by_category: dict[str, Any] = {}
+    categories = sorted({result["expected_category"] or "unspecified" for result in results})
+    for category in categories:
+        category_rows = [r for r in results if (r["expected_category"] or "unspecified") == category]
+        category_rules_confusion = {
+            gold: {pred: 0 for pred in ("accept", "reject", "review")}
+            for gold in sorted(GOLD_LABELS)
+        }
+        category_combined_confusion = ({
+            gold: {pred: 0 for pred in ("accept", "reject", "review")}
+            for gold in sorted(GOLD_LABELS)
+        } if run_vlm else None)
+        for row in category_rows:
+            gold = row["gold_label"]
+            rules_pred = "accept" if row["rules_only_status"] == "通过" else "reject"
+            category_rules_confusion[gold][rules_pred] += 1
+            if run_vlm:
+                category_combined_confusion[gold][STATUS_TO_LABEL[row["combined_status"]]] += 1
+        by_category[category] = {
+            "sample_count": len(category_rows),
+            "labels": dict(Counter(row["gold_label"] for row in category_rows)),
+            "rules_only_confusion_gold_by_prediction": category_rules_confusion,
+            "rules_plus_vlm_confusion_gold_by_prediction": category_combined_confusion,
+            "rules_only_false_accepts_of_rejects": sum(
+                row["gold_label"] == "reject" and row["rules_only_status"] == "通过"
+                for row in category_rows
+            ),
+            "rules_plus_vlm_false_accepts_of_rejects": (
+                sum(row["gold_label"] == "reject" and row["combined_status"] == "通过"
+                    for row in category_rows) if run_vlm else None
+            ),
+            "rules_only_false_rejects_of_accepts": sum(
+                row["gold_label"] == "accept" and row["rules_only_status"] == "不通过"
+                for row in category_rows
+            ),
+            "rules_plus_vlm_false_rejects_of_accepts": (
+                sum(row["gold_label"] == "accept" and row["combined_status"] == "不通过"
+                    for row in category_rows) if run_vlm else None
+            ),
+            "rules_plus_vlm_exact_matches": (
+                sum(category_combined_confusion[label][label] for label in GOLD_LABELS)
+                if run_vlm else None
+            ),
+        }
+
+    try:
+        dataset_reference = manifest_path.relative_to(PROJECT_ROOT).as_posix()
+    except ValueError:
+        dataset_reference = manifest_path.name
     return {
-        "dataset": str(manifest_path),
+        "dataset": dataset_reference,
         "evaluation_mode": "rules_plus_vlm" if run_vlm else "rules_only_baseline",
         "requirement": requirement,
+        "expected_categories": categories,
         "sample_count": len(results),
         "labels": dict(Counter(result["gold_label"] for result in results)),
         "model": (model or get_vlm_settings().model) if run_vlm else None,
@@ -149,6 +213,7 @@ def run_benchmark(
             "vlm_latency_ms_p50": _percentile(vlm_ms_values, 0.50) if run_vlm else None,
             "vlm_latency_ms_p95": _percentile(vlm_ms_values, 0.95) if run_vlm else None,
             "wall_clock_elapsed_ms": round((time.perf_counter() - total_started) * 1000),
+            "by_expected_category": by_category,
         },
         "results": results,
         "interpretation": (
@@ -168,8 +233,9 @@ def save_report(report: dict[str, Any], output_path: str | Path) -> None:
 def save_results_csv(report: dict[str, Any], output_path: str | Path) -> None:
     output_path = Path(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    fields = ["id", "image", "gold_label", "rules_only_status", "combined_status",
-              "rules_latency_ms", "combined_latency_ms", "vlm_reason", "source",
+    fields = ["id", "image", "expected_category", "requirement", "gold_label",
+              "rules_only_status", "combined_status", "rules_latency_ms",
+              "combined_latency_ms", "vlm_reason", "source", "license",
               "annotation_method", "notes"]
     with output_path.open("w", encoding="utf-8-sig", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)

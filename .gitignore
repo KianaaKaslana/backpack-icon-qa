@@ -3,4 +3,6 @@ __pycache__/
 *.py[cod]
 reports/*.json
 reports/*.csv
+!reports/eval_v1.json
+!reports/eval_v1.csv
 config.local.json

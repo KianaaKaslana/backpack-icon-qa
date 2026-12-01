@@ -26,7 +26,10 @@ def _parser() -> argparse.ArgumentParser:
 
     benchmark = commands.add_parser("benchmark", help="在带人工标注的 CSV manifest 上对比规则与规则+VLM")
     benchmark.add_argument("--manifest", required=True, type=Path)
-    benchmark.add_argument("--require", default="一把剑，且图中不含文字")
+    benchmark.add_argument(
+        "--require", default=None,
+        help="所有样例的共用内容要求；expected_category 会自动作为每张图的目标类别",
+    )
     benchmark.add_argument("--model", default=None)
     benchmark.add_argument("--base-url", default=None)
     benchmark.add_argument("--review-seconds", type=float, default=45,
